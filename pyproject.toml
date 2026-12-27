@@ -1,0 +1,9 @@
+[project]
+name = "distributed-job-scheduler"
+version = "0.1.0"
+description = "Distributed Job Scheduler built with FastAPI, PostgreSQL, SQLAlchemy, Alembic, and Redis."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
